@@ -1,0 +1,22 @@
+# Node dependencies
+node_modules
+npm-debug.log
+yarn-error.log
+
+# Build output
+frontend/build
+backend/dist
+
+# Docker volumes and system files
+data/
+*.pid
+*.log
+*.env
+
+# VS Code and OS files
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Docker
+mongo-data
